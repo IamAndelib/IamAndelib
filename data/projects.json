@@ -14,7 +14,7 @@
     "status": "released",
     "credit": null,
     "logo": "assets/icons/projects/tally.svg",
-    "stars": 55,
+    "stars": 58,
     "downloads": 712
   },
   {
@@ -51,8 +51,8 @@
     "status": "released",
     "credit": null,
     "logo": "assets/icons/projects/kpeek.svg",
-    "stars": 4,
-    "downloads": 200
+    "stars": 5,
+    "downloads": 201
   },
   {
     "slug": "cyberjuke",
