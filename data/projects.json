@@ -14,8 +14,8 @@
     "status": "released",
     "credit": null,
     "logo": "assets/icons/projects/tally.svg",
-    "stars": 58,
-    "downloads": 712
+    "stars": 60,
+    "downloads": 739
   },
   {
     "slug": "tessera",
@@ -89,7 +89,7 @@
     "credit": null,
     "logo": "assets/icons/projects/kde-snap-overlay.svg",
     "stars": 3,
-    "downloads": 26
+    "downloads": 27
   },
   {
     "slug": "window-geometry-restore",
@@ -107,7 +107,7 @@
     "credit": null,
     "logo": "assets/icons/projects/window-geometry-restore.svg",
     "stars": 3,
-    "downloads": 67
+    "downloads": 68
   },
   {
     "slug": "redux-video-player",
