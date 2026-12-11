@@ -14,8 +14,8 @@
     "status": "released",
     "credit": null,
     "logo": "assets/icons/projects/tally.svg",
-    "stars": 76,
-    "downloads": 1031
+    "stars": 78,
+    "downloads": 1096
   },
   {
     "slug": "tessera",
@@ -70,8 +70,8 @@
     "status": "released",
     "credit": null,
     "logo": "assets/icons/projects/cyberjuke.png",
-    "stars": 6,
-    "downloads": 254
+    "stars": 7,
+    "downloads": 292
   },
   {
     "slug": "kde-snap-overlay",
