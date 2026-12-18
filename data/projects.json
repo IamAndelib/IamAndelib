@@ -18,22 +18,22 @@
     "downloads": 2100
   },
   {
-    "slug": "tessera",
-    "repo": "Tessera",
-    "name": "Tessera",
-    "pitch": "Hyprland-style dwindle tiling for KDE Plasma 6, as a native KWin script.",
+    "slug": "simple-desktop-indicator",
+    "repo": "simple-desktop-indicator",
+    "name": "Simple Desktop Indicator",
+    "pitch": "A Plasma 6 panel widget that shows your virtual desktops as numbers or GNOME-style dots.",
     "stack": [
-      "TypeScript",
       "QML",
-      "KWin"
+      "JavaScript",
+      "Plasma"
     ],
-    "platform": "KWin script",
-    "link": "https://github.com/IamAndelib/Tessera",
+    "platform": "Plasma widget",
+    "link": "https://github.com/IamAndelib/simple-desktop-indicator",
     "status": "released",
     "credit": null,
-    "logo": "assets/icons/projects/tessera.png",
-    "stars": 16,
-    "downloads": 0
+    "logo": "assets/icons/projects/simple-desktop-indicator.svg",
+    "stars": 2,
+    "downloads": 7
   },
   {
     "slug": "cyberjuke",

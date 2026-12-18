@@ -12,8 +12,8 @@
   <tr>
     <td width="33%" valign="top">
       <b>KDE Plasma tools</b><br>
-      KWin scripts that make Plasma 6 tile, snap and remember your windows.<br>
-      <a href="https://github.com/IamAndelib/Tessera">Tessera</a> · <a href="https://github.com/IamAndelib/kde-snap-overlay">snap-overlay</a> · <a href="https://github.com/IamAndelib/window-geometry-restore">geometry-restore</a>
+      KWin scripts and panel widgets that help Plasma 6 snap windows, remember them and show your desktops.<br>
+      <a href="https://github.com/IamAndelib/kde-snap-overlay">snap-overlay</a> · <a href="https://github.com/IamAndelib/window-geometry-restore">geometry-restore</a> · <a href="https://github.com/IamAndelib/simple-desktop-indicator">desktop indicator</a>
     </td>
     <td width="33%" valign="top">
       <b>Android apps</b><br>
@@ -32,7 +32,7 @@
 
 <p align="center">
 <a href="https://github.com/IamAndelib/Tally-android"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tally-dark.svg"><img src="assets/cards/tally-light.svg" alt="Tally" width="49%"></picture></a>
-<a href="https://github.com/IamAndelib/Tessera"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tessera-dark.svg"><img src="assets/cards/tessera-light.svg" alt="Tessera" width="49%"></picture></a>
+<a href="https://github.com/IamAndelib/simple-desktop-indicator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/simple-desktop-indicator-dark.svg"><img src="assets/cards/simple-desktop-indicator-light.svg" alt="Simple Desktop Indicator" width="49%"></picture></a>
 </p>
 
 <p align="center">
