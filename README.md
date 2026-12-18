@@ -32,11 +32,11 @@
 
 <p align="center">
 <a href="https://github.com/IamAndelib/Tally-android"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tally-dark.svg"><img src="assets/cards/tally-light.svg" alt="Tally" width="49%"></picture></a>
-<a href="https://github.com/IamAndelib/simple-desktop-indicator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/simple-desktop-indicator-dark.svg"><img src="assets/cards/simple-desktop-indicator-light.svg" alt="Simple Desktop Indicator" width="49%"></picture></a>
+<a href="https://github.com/IamAndelib/CyberJuke"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cyberjuke-dark.svg"><img src="assets/cards/cyberjuke-light.svg" alt="CyberJuke" width="49%"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/IamAndelib/CyberJuke"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cyberjuke-dark.svg"><img src="assets/cards/cyberjuke-light.svg" alt="CyberJuke" width="49%"></picture></a>
+<a href="https://github.com/IamAndelib/simple-desktop-indicator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/simple-desktop-indicator-dark.svg"><img src="assets/cards/simple-desktop-indicator-light.svg" alt="Simple Desktop Indicator" width="49%"></picture></a>
 <a href="https://github.com/IamAndelib/kde-snap-overlay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/kde-snap-overlay-dark.svg"><img src="assets/cards/kde-snap-overlay-light.svg" alt="kde-snap-overlay" width="49%"></picture></a>
 </p>
 
