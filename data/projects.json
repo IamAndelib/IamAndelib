@@ -15,7 +15,7 @@
     "credit": null,
     "logo": "assets/icons/projects/tally.svg",
     "stars": 84,
-    "downloads": 2040
+    "downloads": 2100
   },
   {
     "slug": "tessera",
@@ -52,7 +52,7 @@
     "credit": null,
     "logo": "assets/icons/projects/cyberjuke.png",
     "stars": 7,
-    "downloads": 355
+    "downloads": 357
   },
   {
     "slug": "kde-snap-overlay",
@@ -70,7 +70,7 @@
     "credit": null,
     "logo": "assets/icons/projects/kde-snap-overlay.svg",
     "stars": 3,
-    "downloads": 48
+    "downloads": 51
   },
   {
     "slug": "window-geometry-restore",
