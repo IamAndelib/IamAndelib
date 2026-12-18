@@ -15,7 +15,7 @@
     "credit": null,
     "logo": "assets/icons/projects/tally.svg",
     "stars": 84,
-    "downloads": 1919
+    "downloads": 2040
   },
   {
     "slug": "tessera",
@@ -52,7 +52,7 @@
     "credit": null,
     "logo": "assets/icons/projects/kpeek.svg",
     "stars": 7,
-    "downloads": 246
+    "downloads": 247
   },
   {
     "slug": "cyberjuke",
@@ -71,7 +71,7 @@
     "credit": null,
     "logo": "assets/icons/projects/cyberjuke.png",
     "stars": 7,
-    "downloads": 347
+    "downloads": 355
   },
   {
     "slug": "kde-snap-overlay",
@@ -106,8 +106,8 @@
     "status": "released",
     "credit": null,
     "logo": "assets/icons/projects/window-geometry-restore.svg",
-    "stars": 3,
-    "downloads": 83
+    "stars": 4,
+    "downloads": 84
   },
   {
     "slug": "redux-video-player",
