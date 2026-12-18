@@ -36,25 +36,6 @@
     "downloads": 0
   },
   {
-    "slug": "kpeek",
-    "repo": "KPeek",
-    "name": "KPeek",
-    "pitch": "Quick Look for Dolphin. Press Meta+Space to preview almost any file.",
-    "stack": [
-      "C++",
-      "Qt 6",
-      "Kirigami",
-      "Flatpak"
-    ],
-    "platform": "KDE Store",
-    "link": "https://github.com/IamAndelib/KPeek",
-    "status": "released",
-    "credit": null,
-    "logo": "assets/icons/projects/kpeek.svg",
-    "stars": 7,
-    "downloads": 247
-  },
-  {
     "slug": "cyberjuke",
     "repo": "CyberJuke",
     "name": "CyberJuke",

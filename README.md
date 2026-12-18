@@ -12,8 +12,8 @@
   <tr>
     <td width="33%" valign="top">
       <b>KDE Plasma tools</b><br>
-      KWin scripts and Dolphin add-ons that make Plasma 6 tile, snap, preview and remember.<br>
-      <a href="https://github.com/IamAndelib/Tessera">Tessera</a> · <a href="https://github.com/IamAndelib/KPeek">KPeek</a> · <a href="https://github.com/IamAndelib/kde-snap-overlay">snap-overlay</a> · <a href="https://github.com/IamAndelib/window-geometry-restore">geometry-restore</a>
+      KWin scripts that make Plasma 6 tile, snap and remember your windows.<br>
+      <a href="https://github.com/IamAndelib/Tessera">Tessera</a> · <a href="https://github.com/IamAndelib/kde-snap-overlay">snap-overlay</a> · <a href="https://github.com/IamAndelib/window-geometry-restore">geometry-restore</a>
     </td>
     <td width="33%" valign="top">
       <b>Android apps</b><br>
@@ -36,16 +36,12 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/IamAndelib/KPeek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/kpeek-dark.svg"><img src="assets/cards/kpeek-light.svg" alt="KPeek" width="49%"></picture></a>
 <a href="https://github.com/IamAndelib/CyberJuke"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cyberjuke-dark.svg"><img src="assets/cards/cyberjuke-light.svg" alt="CyberJuke" width="49%"></picture></a>
-</p>
-
-<p align="center">
 <a href="https://github.com/IamAndelib/kde-snap-overlay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/kde-snap-overlay-dark.svg"><img src="assets/cards/kde-snap-overlay-light.svg" alt="kde-snap-overlay" width="49%"></picture></a>
-<a href="https://github.com/IamAndelib/window-geometry-restore"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/window-geometry-restore-dark.svg"><img src="assets/cards/window-geometry-restore-light.svg" alt="window-geometry-restore" width="49%"></picture></a>
 </p>
 
 <p align="center">
+<a href="https://github.com/IamAndelib/window-geometry-restore"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/window-geometry-restore-dark.svg"><img src="assets/cards/window-geometry-restore-light.svg" alt="window-geometry-restore" width="49%"></picture></a>
 <a href="https://github.com/IamAndelib/Redux-Video-Player"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/redux-video-player-dark.svg"><img src="assets/cards/redux-video-player-light.svg" alt="Redux Video Player" width="49%"></picture></a>
 </p>
 

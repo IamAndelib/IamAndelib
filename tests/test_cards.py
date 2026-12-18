@@ -65,7 +65,7 @@ def test_fetch_failure_keeps_last_values(tmp_path, monkeypatch):
     assert bc.main(["--data", str(data), "--out", str(out)]) == 0
     new = json.loads(data.read_text())
     assert [(p["stars"], p["downloads"]) for p in new] == [(p["stars"], p["downloads"]) for p in PROJECTS]
-    assert len(list(out.glob("*.svg"))) == 14
+    assert len(list(out.glob("*.svg"))) == 2 * len(PROJECTS)
 
 
 @pytest.mark.parametrize("payload", [{}, {"stargazers_count": None}, [], "x"])
