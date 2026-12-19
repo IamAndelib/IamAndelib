@@ -15,7 +15,7 @@
     "credit": null,
     "logo": "assets/icons/projects/tally.svg",
     "stars": 84,
-    "downloads": 2102
+    "downloads": 2132
   },
   {
     "slug": "simple-desktop-indicator",
@@ -33,7 +33,7 @@
     "credit": null,
     "logo": "assets/icons/projects/simple-desktop-indicator.svg",
     "stars": 2,
-    "downloads": 7
+    "downloads": 10
   },
   {
     "slug": "cyberjuke",
@@ -87,8 +87,8 @@
     "status": "released",
     "credit": null,
     "logo": "assets/icons/projects/window-geometry-restore.svg",
-    "stars": 4,
-    "downloads": 84
+    "stars": 5,
+    "downloads": 85
   },
   {
     "slug": "redux-video-player",
