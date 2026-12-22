@@ -15,7 +15,7 @@
     "credit": null,
     "logo": "assets/icons/projects/tally.svg",
     "stars": 88,
-    "downloads": 2281
+    "downloads": 2336
   },
   {
     "slug": "simple-desktop-indicator",
@@ -52,7 +52,7 @@
     "credit": null,
     "logo": "assets/icons/projects/cyberjuke.png",
     "stars": 7,
-    "downloads": 361
+    "downloads": 364
   },
   {
     "slug": "kde-snap-overlay",
@@ -70,7 +70,7 @@
     "credit": null,
     "logo": "assets/icons/projects/kde-snap-overlay.svg",
     "stars": 3,
-    "downloads": 51
+    "downloads": 54
   },
   {
     "slug": "window-geometry-restore",
@@ -88,7 +88,7 @@
     "credit": null,
     "logo": "assets/icons/projects/window-geometry-restore.svg",
     "stars": 5,
-    "downloads": 85
+    "downloads": 86
   },
   {
     "slug": "redux-video-player",
