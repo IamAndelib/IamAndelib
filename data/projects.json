@@ -15,7 +15,7 @@
     "credit": null,
     "logo": "assets/icons/projects/tally.svg",
     "stars": 93,
-    "downloads": 2620
+    "downloads": 2786
   },
   {
     "slug": "simple-desktop-indicator",
@@ -51,8 +51,8 @@
     "status": "released",
     "credit": null,
     "logo": "assets/icons/projects/cyberjuke.png",
-    "stars": 7,
-    "downloads": 376
+    "stars": 8,
+    "downloads": 400
   },
   {
     "slug": "kde-snap-overlay",
